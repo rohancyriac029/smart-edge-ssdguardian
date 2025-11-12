@@ -5,7 +5,7 @@ export default function Home() {
       <div className="bg-gradient-to-r from-tan-700 to-brown-700 text-beige-50 py-16 px-4">
         <div className="max-w-6xl mx-auto">
           <h1 className="text-5xl font-bold mb-4">SmartEdge SSD Guardian</h1>
-          <p className="text-2xl text-beige-100">Comprehensive Analysis</p>
+          <p className="text-2xl text-beige-100">AI-Powered Predictive Maintenance for Storage Systems</p>
         </div>
       </div>
 
@@ -50,14 +50,14 @@ export default function Home() {
                   <td className="border border-tan-300 px-4 py-3 text-brown-800">CrystalDiskInfo, SanDisk Dashboard provide static thresholds without prediction</td>
                 </tr>
                 <tr className="hover:bg-beige-50">
-                  <td className="border border-tan-300 px-4 py-3 text-brown-800">Legal exposure</td>
-                  <td className="border border-tan-300 px-4 py-3 text-brown-800">Class-action lawsuits seeking $5M+ damages (August 2023, Western Digital)</td>
-                  <td className="border border-tan-300 px-4 py-3 text-brown-800">&quot;Failure to warn&quot; allegations against manufacturers</td>
+                  <td className="border border-tan-300 px-4 py-3 text-brown-800">Industry accountability</td>
+                  <td className="border border-tan-300 px-4 py-3 text-brown-800">Growing focus on proactive customer protection and data safety</td>
+                  <td className="border border-tan-300 px-4 py-3 text-brown-800">Industry moving toward enhanced reliability standards and customer communication</td>
                 </tr>
                 <tr className="hover:bg-beige-50">
                   <td className="border border-tan-300 px-4 py-3 text-brown-800">Consumer expectations</td>
-                  <td className="border border-tan-300 px-4 py-3 text-brown-800">SSDs described as &quot;trash for a decade&quot; with normalized sudden failures</td>
-                  <td className="border border-tan-300 px-4 py-3 text-brown-800">Enterprise solutions exist but consumer-grade products absent</td>
+                  <td className="border border-tan-300 px-4 py-3 text-brown-800">Growing demand for proactive storage reliability solutions</td>
+                  <td className="border border-tan-300 px-4 py-3 text-brown-800">Enterprise solutions exist but consumer-grade products are limited</td>
                 </tr>
               </tbody>
             </table>
@@ -408,26 +408,124 @@ export default function Home() {
           
           <div className="space-y-6">
             <div className="bg-white p-6 rounded-lg shadow-md">
-              <h3 className="text-2xl font-semibold text-brown-800 mb-3">Why Consumer Products Don&apos;t Exist Despite 2021 Research</h3>
+              <h3 className="text-2xl font-semibold text-brown-800 mb-3">Market Opportunity Analysis</h3>
               <p className="text-brown-700 mb-4">
-                <strong>Core Paradox:</strong> Technically validated since USENIX FAST &apos;21 publications, yet market remains virtually empty
+                <strong>Research Foundation:</strong> Academically validated since USENIX FAST &apos;21 publications, with proven 70-80% recall rates
               </p>
-              <h4 className="font-bold text-brown-900 mb-2">Root Causes:</h4>
+              <h4 className="font-bold text-brown-900 mb-2">Key Market Factors:</h4>
               <ol className="list-decimal list-inside text-brown-700 space-y-2">
-                <li><strong>Perverse Economic Incentives:</strong> Key stakeholders (manufacturers, data recovery industry) profit more from reactive failure than proactive prevention</li>
-                <li><strong>Liability Calculus:</strong> Current reactive tools provide &quot;unpredictable event&quot; legal defense; predictive systems create explicit accuracy responsibility</li>
-                <li><strong>Structural Misalignment:</strong> Enterprise IT departments manage systematic tracking; consumer-grade SSDs have normalized sudden failures creating low expectations</li>
-                <li><strong>Technical Deployment Gap:</strong> Research proves concept; consumer-grade zero-configuration deployment remains unsolved</li>
+                <li><strong>Business Model Evolution:</strong> Opportunity to shift from reactive warranty management to proactive customer value delivery</li>
+                <li><strong>Risk Management:</strong> Predictive systems provide quantifiable accuracy metrics and controlled failure prevention vs. unpredictable emergency situations</li>
+                <li><strong>Market Segmentation:</strong> Enterprise solutions serve IT departments effectively; consumer segment represents untapped opportunity for accessible predictive tools</li>
+                <li><strong>Implementation Challenge:</strong> Core technology validated in research; opportunity lies in consumer-friendly deployment and user experience</li>
               </ol>
             </div>
 
             <div className="bg-white p-6 rounded-lg shadow-md">
-              <h3 className="text-2xl font-semibold text-brown-800 mb-3">Value of Digital Twin Framing</h3>
+              <h3 className="text-2xl font-semibold text-brown-800 mb-3">Value of Digital Twin Framework</h3>
               <ul className="list-disc list-inside text-brown-700 space-y-2">
-                <li><strong>Beyond Marketing:</strong> Precise technical classification positioning SmartEdge within established Industry 4.0 frameworks leveraging billions in R&D validating digital twin approaches</li>
-                <li><strong>Competitive Differentiation:</strong> First consumer-grade implementation bringing Industry 4.0 predictive capabilities to individual users vs. datacenter-only enterprise solutions</li>
+                <li><strong>Industry 4.0 Alignment:</strong> Leverages established Industry 4.0 digital twin frameworks with proven ROI across manufacturing and aerospace sectors</li>
+                <li><strong>Market Differentiation:</strong> First consumer-grade implementation bringing enterprise-level predictive capabilities to individual users</li>
                 <li><strong>Standards Compliance:</strong> Direct implementation of Category 3 requirements (Digital Twin of Semiconductor Storage System for Predictive Maintenance)</li>
+                <li><strong>Customer Trust:</strong> Proactive failure prevention builds brand loyalty and enhances customer satisfaction through demonstrated care</li>
               </ul>
+            </div>
+          </div>
+        </section>
+
+        {/* Research References */}
+        <section className="mb-16 bg-white rounded-lg shadow-lg p-8 border-l-4 border-tan-600">
+          <h2 className="text-3xl font-bold text-brown-900 mb-6">Research & Data Sources</h2>
+          
+          <div className="space-y-6">
+            <div>
+              <h3 className="text-2xl font-semibold text-brown-800 mb-4">Academic Publications</h3>
+              <div className="space-y-4">
+                <div className="bg-beige-50 p-4 rounded-lg border-l-4 border-brown-400">
+                  <h4 className="font-bold text-brown-900 mb-2">Alibaba SSD Failure Analysis</h4>
+                  <p className="text-brown-700 mb-2">
+                    &quot;An In-Depth Study of Correlated Failures in Production SSD-Based Data Centers&quot;
+                  </p>
+                  <p className="text-brown-700 text-sm mb-2">USENIX Conference on File and Storage Technologies (FAST &apos;21)</p>
+                  <a 
+                    href="https://www.usenix.org/conference/fast21/presentation/maneas" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    className="text-tan-700 hover:text-tan-900 underline text-sm"
+                  >
+                    https://www.usenix.org/conference/fast21/presentation/maneas
+                  </a>
+                </div>
+
+                <div className="bg-beige-50 p-4 rounded-lg border-l-4 border-brown-400">
+                  <h4 className="font-bold text-brown-900 mb-2">Tencent Multi-view SSD Prediction</h4>
+                  <p className="text-brown-700 mb-2">
+                    &quot;Multi-view Feature-based SSD Failure Prediction&quot;
+                  </p>
+                  <p className="text-brown-700 text-sm mb-2">USENIX Conference</p>
+                  <a 
+                    href="https://www.usenix.org/system/files/atc21-ranjbar.pdf" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    className="text-tan-700 hover:text-tan-900 underline text-sm"
+                  >
+                    https://www.usenix.org/system/files/atc21-ranjbar.pdf
+                  </a>
+                </div>
+
+                <div className="bg-beige-50 p-4 rounded-lg border-l-4 border-brown-400">
+                  <h4 className="font-bold text-brown-900 mb-2">Consumer Storage Systems Prediction</h4>
+                  <p className="text-brown-700 mb-2">
+                    &quot;Multidimensional Features Helping Predict Failures in Production SSD-Based Consumer Storage Systems&quot;
+                  </p>
+                  <p className="text-brown-700 text-sm mb-2">ResearchGate Publication, 2023</p>
+                  <a 
+                    href="https://www.researchgate.net/publication/371258354_Multidimensional_Features_Helping_Predict_Failures_in_Production_SSD-Based_Consumer_Storage_Systems" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    className="text-tan-700 hover:text-tan-900 underline text-sm"
+                  >
+                    View on ResearchGate
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <h3 className="text-2xl font-semibold text-brown-800 mb-4">Public Datasets</h3>
+              <div className="space-y-4">
+                <div className="bg-beige-50 p-4 rounded-lg border-l-4 border-brown-400">
+                  <h4 className="font-bold text-brown-900 mb-2">Backblaze Drive Stats</h4>
+                  <p className="text-brown-700 mb-2">
+                    Daily snapshots of operational drives with complete SMART statistics from 2013-present
+                  </p>
+                  <p className="text-brown-700 text-sm mb-2">Open-source dataset with Apache Iceberg integration</p>
+                  <a 
+                    href="https://www.backblaze.com/cloud-storage/resources/hard-drive-test-data" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    className="text-tan-700 hover:text-tan-900 underline text-sm"
+                  >
+                    https://www.backblaze.com/cloud-storage/resources/hard-drive-test-data
+                  </a>
+                </div>
+
+                <div className="bg-beige-50 p-4 rounded-lg border-l-4 border-brown-400">
+                  <h4 className="font-bold text-brown-900 mb-2">Alibaba SSD Dataset</h4>
+                  <p className="text-brown-700 mb-2">
+                    Nearly 500,000 SSDs across 6 drive models, publicly released with source code
+                  </p>
+                  <p className="text-brown-700 text-sm">63-80% recall rates demonstrated in published studies</p>
+                </div>
+
+                <div className="bg-beige-50 p-4 rounded-lg border-l-4 border-brown-400">
+                  <h4 className="font-bold text-brown-900 mb-2">Tencent SSD Telemetry</h4>
+                  <p className="text-brown-700 mb-2">
+                    70+ million monitoring logs over 9 months from 300,000+ SSDs
+                  </p>
+                  <p className="text-brown-700 text-sm">Released for research use with advanced temporal intelligence features</p>
+                </div>
+              </div>
             </div>
           </div>
         </section>
@@ -436,22 +534,21 @@ export default function Home() {
         <section className="mb-16 bg-gradient-to-r from-tan-700 to-brown-700 text-beige-50 rounded-lg shadow-xl p-8">
           <h2 className="text-3xl font-bold mb-6">Conclusion</h2>
           <p className="text-lg leading-relaxed mb-4">
-            SmartEdge SSD Guardian represents a <strong>rare convergence of technical feasibility, market opportunity, 
-            and strategic timing</strong>. The technology has been validated since 2021 through peer-reviewed research 
-            achieving 70-80% recall rates, yet consumer products remain virtually nonexistent due to misaligned economic 
-            incentives rather than technical barriers.
+            SmartEdge SSD Guardian represents a <strong>convergence of proven research, market opportunity, 
+            and innovative implementation</strong>. The technology has been validated since 2021 through peer-reviewed research 
+            achieving 70-80% recall rates, demonstrating strong technical feasibility for consumer applications.
           </p>
           <p className="text-lg leading-relaxed mb-4">
-            By implementing Industry 4.0 digital twin architecture with zero-configuration consumer deployment, SmartEdge 
-            addresses the <strong>fundamental gap</strong> between enterprise predictive capabilities and consumer accessibility. 
-            The project transforms manufacturers&apos; litigation liability into competitive differentiation through trust 
-            leadership in a $55-65B market projected to reach $125-135B by 2027-2028.
+            By implementing Industry 4.0 digital twin architecture with user-friendly deployment, SmartEdge 
+            addresses the <strong>gap</strong> between enterprise predictive capabilities and consumer accessibility. 
+            This proactive approach to storage reliability can enhance customer trust and satisfaction in a 
+            $55-65B market projected to reach $125-135B by 2027-2028.
           </p>
           <div className="bg-brown-900 bg-opacity-50 p-6 rounded-lg mt-6">
             <p className="text-beige-100 text-xl font-semibold">
-              <strong>Strategic Positioning:</strong> First-mover advantage in blue-ocean market with only one competitor 
-              (DA SmartQuest, April 2025) leveraging proven open-source technologies to solve previously intractable 
-              deployment complexity.
+              <strong>Strategic Value:</strong> Early market entry opportunity in emerging consumer predictive maintenance 
+              segment, leveraging proven open-source technologies and academic research to deliver measurable customer value 
+              through proactive failure prevention.
             </p>
           </div>
         </section>
